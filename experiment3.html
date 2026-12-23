@@ -1,0 +1,103 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>School Time Table</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            text-align: center;
+            background-color: #f0f8ff;
+        }
+
+        h1 {
+            color: darkblue;
+        }
+
+        table {
+            width: 90%;
+            margin: 20px auto;
+            border-collapse: collapse;
+            background-color: white;
+        }
+
+        th, td {
+            border: 1px solid black;
+            padding: 12px;
+        }
+
+        th {
+            background-color: #4682b4;
+            color: white;
+        }
+
+        .break {
+            background-color: #ffe4b5;
+            font-weight: bold;
+        }
+
+        td {
+            background-color: #e6f7ff;
+        }
+    </style>
+</head>
+
+<body>
+
+    <h1>ABC Public School</h1>
+    <h2>Class 10 - Time Table</h2>
+
+    <table>
+        <tr>
+            <th>Day / Time</th>
+            <th>9:00 - 10:00</th>
+            <th>10:00 - 11:00</th>
+            <th>11:00 - 11:30</th>
+            <th>11:30 - 12:30</th>
+            <th>12:30 - 1:30</th>
+        </tr>
+
+        <tr>
+            <th>Monday</th>
+            <td>English</td>
+            <td>Mathematics</td>
+            <td class="break" rowspan="5">Break</td>
+            <td>Science</td>
+            <td>Computer</td>
+        </tr>
+
+        <tr>
+            <th>Tuesday</th>
+            <td>Hindi</td>
+            <td>Science</td>
+            <td>Mathematics</td>
+            <td>English</td>
+        </tr>
+
+        <tr>
+            <th>Wednesday</th>
+            <td>Mathematics</td>
+            <td>Computer</td>
+            <td>Hindi</td>
+            <td>Science</td>
+        </tr>
+
+        <tr>
+            <th>Thursday</th>
+            <td>Science</td>
+            <td>English</td>
+            <td>Computer</td>
+            <td>Mathematics</td>
+        </tr>
+
+        <tr>
+            <th>Friday</th>
+            <td>Computer</td>
+            <td>Hindi</td>
+            <td>English</td>
+            <td>Science</td>
+        </tr>
+    </table>
+
+</body>
+</html>
